@@ -28,9 +28,9 @@ dedicated five-model runner package. Its 200 IDs, query hashes, and gold hashes
 match that runner's reference. `manifest.tsv` records counts and SHA-256 hashes
 for these distributed files.
 
-The archived multimodel runner in Package 02 covers seven subsets. TAT-QA uses a
-separate runner, provided in [TATQA_five_models.zip](../TATQA_five_models.zip).
-The old 610-query TAT-QA file in Package 02 belongs to an earlier setup.
-Verification here covers input provenance and the TAT-QA dry run. Full
-paper-table reproduction requires the corresponding run configurations and
-scoring outputs.
+The evaluation inputs for all eight subsets are provided in this directory.
+The main evaluation code is in
+[Package 02](../02_Main_Evaluation_Resume_and_Scoring.zip), and the
+TAT-QA evaluation runner is provided separately in
+[TATQA_five_models.zip](../TATQA_five_models.zip).
+`manifest.tsv` records the counts and SHA-256 hashes of the distributed inputs.
