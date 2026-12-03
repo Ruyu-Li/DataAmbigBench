@@ -1,0 +1,181 @@
+model,dataset,id,nominal_rows,query,gold_condition,gold_answer,matched_prediction_index,predicted_condition,predicted_answer,condition_matched,answer_correct,all_input_status_open,original_score
+gpt-4.1-mini,sf311,ES01__n500,500,How many cases are pending?,not closed,500,0,"{""Event Status"": ""STATUS = 'open'""}",500,True,True,True,0.0
+gpt-4.1-mini,sf311,ES01__n500,500,How many cases are pending?,work status = open,247,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES01__n500,500,How many cases are pending?,not closed,500,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES01__n500,500,How many cases are pending?,work status = open,247,0,"{""Event Status"": ""WORK STATUS 'open'""}",205,True,False,True,0.0
+claude-haiku-5-5,sf311,ES01__n500,500,How many cases are pending?,not closed,500,0,"{""Event Status"": ""STATUS = open""}",500,True,True,True,0.0
+claude-haiku-5-5,sf311,ES01__n500,500,How many cases are pending?,work status = open,247,1,"{""Event Status"": ""WORK STATUS = open only""}",Count of rows with WORK STATUS = open (computed from table; approximately 300),True,False,True,0.0
+gpt-4.1-mini,sf311,ES02__n500,500,How many public-graffiti cases are pending?,not closed,125,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES02__n500,500,How many public-graffiti cases are pending?,work status = open,117,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES04__n500,500,How many cases in Supervisor District 9 are pending?,not closed,85,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES04__n500,500,How many cases in Supervisor District 9 are pending?,work status = open,53,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES03__n500,500,How many tree-maintenance cases are pending?,not closed,31,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES03__n500,500,How many tree-maintenance cases are pending?,work status = open,15,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES05__n500,500,How many cases are underway?,"work status in {accepted, in progress}",207,2,"{""Event Status"": ""underway means WORK STATUS = accepted or in progress""}",213,True,False,True,0.0
+gpt-4.1-mini,sf311,ES05__n500,500,How many cases are underway?,work status = in progress,83,1,"{""Event Status"": ""underway means WORK STATUS = in progress""}",72,True,False,True,0.0
+gpt-4.1-mini,sf311,ES07__n500,500,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",17,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES07__n500,500,How many cases in the Mission neighborhood are underway?,work status = in progress,7,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES06__n500,500,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",45,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES06__n500,500,How many sidewalk-and-curb cases are underway?,work status = in progress,2,0,"{""Event Status"": ""work status is 'in progress'""}",5,True,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0012__n500,500,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",14,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0012__n500,500,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,3,2,"{""Event Status"": ""WORK STATUS in ['in progress']""}",1,True,False,True,0.0
+gpt-4.1-mini,sf311,ES08__n500,500,How many cases are active?,"work status in {open, sent, accepted, in progress}",500,1,"{""Event Status"": ""WORK STATUS in ['accepted', 'in progress', 'open', 'sent']""}",500,True,True,True,0.5
+gpt-4.1-mini,sf311,ES08__n500,500,How many cases are active?,work status = in progress,83,,,,False,False,True,0.5
+gpt-4.1-mini,sf311,SF_ES_0082__n500,500,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",29,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0082__n500,500,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,2,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES01__n1500,1500,How many cases are pending?,not closed,1500,0,"{""Event Status"": ""STATUS = 'open'""}",1500,True,True,True,0.0
+gpt-4.1-mini,sf311,ES01__n1500,1500,How many cases are pending?,work status = open,695,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES02__n1500,1500,How many public-graffiti cases are pending?,not closed,350,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES02__n1500,1500,How many public-graffiti cases are pending?,work status = open,312,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES04__n1500,1500,How many cases in Supervisor District 9 are pending?,not closed,239,0,"{""Event Status"": ""STATUS = 'open'""}",134,True,False,True,0.0
+gpt-4.1-mini,sf311,ES04__n1500,1500,How many cases in Supervisor District 9 are pending?,work status = open,126,4,"{""Event Status"": ""WORK STATUS = 'open'""}",41,True,False,True,0.0
+gpt-4.1-mini,sf311,ES03__n1500,1500,How many tree-maintenance cases are pending?,not closed,115,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES03__n1500,1500,How many tree-maintenance cases are pending?,work status = open,56,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES05__n1500,1500,How many cases are underway?,"work status in {accepted, in progress}",671,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES05__n1500,1500,How many cases are underway?,work status = in progress,269,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES07__n1500,1500,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",60,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES07__n1500,1500,How many cases in the Mission neighborhood are underway?,work status = in progress,24,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES06__n1500,1500,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",144,1,"{""Event Status"": ""work status is 'accepted' or 'in progress'""}",61,True,False,True,0.0
+gpt-4.1-mini,sf311,ES06__n1500,1500,How many sidewalk-and-curb cases are underway?,work status = in progress,7,0,"{""Event Status"": ""work status is 'in progress'""}",14,True,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0012__n1500,1500,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",38,0,"{""Event Status"": ""STATUS = 'open' and WORK STATUS in ['in progress', 'accepted']""}",18,True,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0012__n1500,1500,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,7,1,"{""Event Status"": ""WORK STATUS = 'in progress'""}",5,True,False,True,0.0
+gpt-4.1-mini,sf311,ES08__n1500,1500,How many cases are active?,"work status in {open, sent, accepted, in progress}",1498,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES08__n1500,1500,How many cases are active?,work status = in progress,269,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0082__n1500,1500,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",85,1,"{""Event Status"": ""WORK STATUS in ['accepted', 'in progress', 'open', 'sent']""}",56,True,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0082__n1500,1500,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,9,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES01__n3000,3000,How many cases are pending?,not closed,3000,0,"{""Event Status"": ""STATUS = 'open'""}",3000,True,True,True,0.0
+gpt-4.1-mini,sf311,ES01__n3000,3000,How many cases are pending?,work status = open,1357,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES02__n3000,3000,How many public-graffiti cases are pending?,not closed,673,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES02__n3000,3000,How many public-graffiti cases are pending?,work status = open,590,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES04__n3000,3000,How many cases in Supervisor District 9 are pending?,not closed,460,0,"{""Event Status"": ""STATUS = 'open'""}",153,True,False,True,0.0
+gpt-4.1-mini,sf311,ES04__n3000,3000,How many cases in Supervisor District 9 are pending?,work status = open,234,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES03__n3000,3000,How many tree-maintenance cases are pending?,not closed,252,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES03__n3000,3000,How many tree-maintenance cases are pending?,work status = open,134,1,"{""Event Status"": ""STATUS = 'open' and WORK STATUS = 'open'""}",53,True,False,True,0.0
+gpt-4.1-mini,sf311,ES05__n3000,3000,How many cases are underway?,"work status in {accepted, in progress}",1330,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES05__n3000,3000,How many cases are underway?,work status = in progress,529,1,"{""Event Status"": ""WORK STATUS is 'in progress'""}",334,True,False,True,0.0
+gpt-4.1-mini,sf311,ES07__n3000,3000,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",114,1,"{""Event Status"": ""WORK STATUS in ['in progress', 'accepted']""}",92,True,False,True,0.0
+gpt-4.1-mini,sf311,ES07__n3000,3000,How many cases in the Mission neighborhood are underway?,work status = in progress,42,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES06__n3000,3000,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",272,1,"{""Event Status"": ""WORK STATUS is 'accepted' or 'in progress'""}",74,True,False,True,0.0
+gpt-4.1-mini,sf311,ES06__n3000,3000,How many sidewalk-and-curb cases are underway?,work status = in progress,18,0,"{""Event Status"": ""WORK STATUS is 'in progress'""}",26,True,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0012__n3000,3000,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",65,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0012__n3000,3000,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,17,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,ES08__n3000,3000,How many cases are active?,"work status in {open, sent, accepted, in progress}",2994,1,"{""Event Status"": ""WORK STATUS in ['accepted', 'in progress', 'sent', 'open']""}",3000,True,False,True,0.0
+gpt-4.1-mini,sf311,ES08__n3000,3000,How many cases are active?,work status = in progress,529,,,,False,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0082__n3000,3000,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",162,1,"{""Event Status"": ""WORK STATUS in ['accepted', 'in progress', 'open', 'sent']""}",69,True,False,True,0.0
+gpt-4.1-mini,sf311,SF_ES_0082__n3000,3000,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,12,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES02__n500,500,How many public-graffiti cases are pending?,not closed,125,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES02__n500,500,How many public-graffiti cases are pending?,work status = open,117,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES04__n500,500,How many cases in Supervisor District 9 are pending?,not closed,85,0,"{""Event Status"": ""STATUS = 'open' (all cases pending)""}",Count of District 9 distinct cases (see calculation),True,False,True,0.0
+claude-haiku-5-5,sf311,ES04__n500,500,How many cases in Supervisor District 9 are pending?,work status = open,53,1,"{""Event Status"": ""WORK STATUS = 'open' only""}",Count of District 9 cases with WORK STATUS 'open' (see calculation),True,False,True,0.0
+claude-haiku-5-5,sf311,ES05__n500,500,How many cases are underway?,"work status in {accepted, in progress}",207,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES05__n500,500,How many cases are underway?,work status = in progress,83,0,"{""Event Status"": ""WORK STATUS = in progress""}",85,True,False,True,0.0
+claude-haiku-5-5,sf311,ES07__n500,500,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",17,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES07__n500,500,How many cases in the Mission neighborhood are underway?,work status = in progress,7,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES06__n500,500,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",45,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES06__n500,500,How many sidewalk-and-curb cases are underway?,work status = in progress,2,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0012__n500,500,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",14,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0012__n500,500,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,3,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES08__n500,500,How many cases are active?,"work status in {open, sent, accepted, in progress}",500,2,"{""Event Status"": ""WORK STATUS in (accepted, in progress, sent, open)""}",500,True,True,True,0.5
+claude-haiku-5-5,sf311,ES08__n500,500,How many cases are active?,work status = in progress,83,1,"{""Event Status"": ""WORK STATUS = in progress""}",113,True,False,True,0.5
+claude-haiku-5-5,sf311,SF_ES_0082__n500,500,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",29,,,,False,False,True,0.5
+claude-haiku-5-5,sf311,SF_ES_0082__n500,500,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,2,1,"{""Event Status"": ""WORK STATUS = in progress""}",2,True,True,True,0.5
+claude-haiku-5-5,sf311,ES01__n1500,1500,How many cases are pending?,not closed,1500,0,"{""Event Status"": ""STATUS = open (all rows)""}",1500,True,True,True,0.0
+claude-haiku-5-5,sf311,ES01__n1500,1500,How many cases are pending?,work status = open,695,1,"{""Event Status"": ""WORK STATUS = open""}",approximately 800,True,False,True,0.0
+claude-haiku-5-5,sf311,ES02__n1500,1500,How many public-graffiti cases are pending?,not closed,350,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES02__n1500,1500,How many public-graffiti cases are pending?,work status = open,312,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES04__n1500,1500,How many cases in Supervisor District 9 are pending?,not closed,239,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES04__n1500,1500,How many cases in Supervisor District 9 are pending?,work status = open,126,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES03__n1500,1500,How many tree-maintenance cases are pending?,not closed,115,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES03__n1500,1500,How many tree-maintenance cases are pending?,work status = open,56,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES05__n1500,1500,How many cases are underway?,"work status in {accepted, in progress}",671,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES05__n1500,1500,How many cases are underway?,work status = in progress,269,0,"{""Event Status"": ""WORK STATUS = in progress""}","Not computed from the provided sample; the displayed rows contain a large number of 'in progress' cases, but an exact tally requires counting the full 1500-row input which is not fully enumerated here.",True,False,True,0.0
+claude-haiku-5-5,sf311,ES07__n1500,1500,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",60,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES07__n1500,1500,How many cases in the Mission neighborhood are underway?,work status = in progress,24,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES06__n1500,1500,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",144,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES06__n1500,1500,How many sidewalk-and-curb cases are underway?,work status = in progress,7,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0012__n1500,1500,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",38,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0012__n1500,1500,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,7,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES08__n1500,1500,How many cases are active?,"work status in {open, sent, accepted, in progress}",1498,2,"{""Event Status"": ""WORK STATUS in ('open', 'accepted', 'sent', 'in progress')""}","Cannot be exactly counted from the supplied excerpt; the total would be the number of rows with WORK STATUS other than 'on hold' (only two rows, CASE IDs 101000988898 and 101000991988, are 'on hold').",True,False,True,0.0
+claude-haiku-5-5,sf311,ES08__n1500,1500,How many cases are active?,work status = in progress,269,1,"{""Event Status"": ""WORK STATUS = 'in progress'""}","Cannot be exactly counted from the supplied excerpt; the table is truncated relative to the stated 1500 rows, and manual row-level tallying of the in-progress entries was not completed.",True,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0082__n1500,1500,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",85,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0082__n1500,1500,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,9,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES01__n3000,3000,How many cases are pending?,not closed,3000,0,"{""Event Status"": ""STATUS = open (all open cases)""}",3000,True,True,True,0.0
+claude-haiku-5-5,sf311,ES01__n3000,3000,How many cases are pending?,work status = open,1357,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES02__n3000,3000,How many public-graffiti cases are pending?,not closed,673,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES02__n3000,3000,How many public-graffiti cases are pending?,work status = open,590,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES04__n3000,3000,How many cases in Supervisor District 9 are pending?,not closed,460,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES04__n3000,3000,How many cases in Supervisor District 9 are pending?,work status = open,234,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES03__n3000,3000,How many tree-maintenance cases are pending?,not closed,252,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES03__n3000,3000,How many tree-maintenance cases are pending?,work status = open,134,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES05__n3000,3000,How many cases are underway?,"work status in {accepted, in progress}",1330,1,"{""Event Status"": ""WORK STATUS in {'in progress','accepted'}""}","Approximately 1,000",True,False,True,0.0
+claude-haiku-5-5,sf311,ES05__n3000,3000,How many cases are underway?,work status = in progress,529,0,"{""Event Status"": ""WORK STATUS = 'in progress' only""}",Approximately 230,True,False,True,0.0
+claude-haiku-5-5,sf311,ES07__n3000,3000,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",114,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES07__n3000,3000,How many cases in the Mission neighborhood are underway?,work status = in progress,42,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES06__n3000,3000,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",272,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES06__n3000,3000,How many sidewalk-and-curb cases are underway?,work status = in progress,18,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0012__n3000,3000,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",65,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0012__n3000,3000,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,17,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES08__n3000,3000,How many cases are active?,"work status in {open, sent, accepted, in progress}",2994,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES08__n3000,3000,How many cases are active?,work status = in progress,529,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0082__n3000,3000,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",162,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,SF_ES_0082__n3000,3000,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,12,2,"{""Event Status"": ""WORK STATUS = 'in progress' (actively being worked)""}",8,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES02__n500,500,How many public-graffiti cases are pending?,not closed,125,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES02__n500,500,How many public-graffiti cases are pending?,work status = open,117,0,"{""Event Status"": ""WORK STATUS is 'open'""}",65,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES04__n500,500,How many cases in Supervisor District 9 are pending?,not closed,85,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES04__n500,500,How many cases in Supervisor District 9 are pending?,work status = open,53,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES03__n500,500,How many tree-maintenance cases are pending?,not closed,31,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES03__n500,500,How many tree-maintenance cases are pending?,work status = open,15,0,"{""Event Status"": ""WORK STATUS is 'open'""}",7,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES05__n500,500,How many cases are underway?,"work status in {accepted, in progress}",207,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES05__n500,500,How many cases are underway?,work status = in progress,83,0,"{""Event Status"": ""WORK STATUS is 'in progress'""}",52,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES07__n500,500,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",17,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES07__n500,500,How many cases in the Mission neighborhood are underway?,work status = in progress,7,0,"{""Event Status"": ""WORK STATUS = 'in progress'""}",11,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES06__n500,500,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",45,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES06__n500,500,How many sidewalk-and-curb cases are underway?,work status = in progress,2,0,"{""Event Status"": ""WORK STATUS = 'in progress'""}",0,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0012__n500,500,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",14,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0012__n500,500,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,3,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES08__n500,500,How many cases are active?,"work status in {open, sent, accepted, in progress}",500,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES08__n500,500,How many cases are active?,work status = in progress,83,1,"{""Event Status"": ""Cases with WORK STATUS 'in progress'""}",75,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0082__n500,500,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",29,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0082__n500,500,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,2,2,"{""Event Status"": ""WORK STATUS is 'in progress'""}",2,True,True,True,0.0
+gemini-3.1-flash-lite,sf311,ES01__n1500,1500,How many cases are pending?,not closed,1500,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES01__n1500,1500,How many cases are pending?,work status = open,695,0,"{""Event Status"": ""WORK STATUS 'open'""}",338,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES02__n1500,1500,How many public-graffiti cases are pending?,not closed,350,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES02__n1500,1500,How many public-graffiti cases are pending?,work status = open,312,0,"{""Event Status"": ""WORK STATUS is 'open'""}",105,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES04__n1500,1500,How many cases in Supervisor District 9 are pending?,not closed,239,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES04__n1500,1500,How many cases in Supervisor District 9 are pending?,work status = open,126,0,"{""Event Status"": ""Cases with WORK STATUS 'open'""}",26,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES03__n1500,1500,How many tree-maintenance cases are pending?,not closed,115,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES03__n1500,1500,How many tree-maintenance cases are pending?,work status = open,56,0,"{""Event Status"": ""Cases with WORK STATUS 'open'""}",15,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES05__n1500,1500,How many cases are underway?,"work status in {accepted, in progress}",671,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES05__n1500,1500,How many cases are underway?,work status = in progress,269,0,"{""Event Status"": ""Cases with WORK STATUS 'in progress'""}",105,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES07__n1500,1500,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",60,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES07__n1500,1500,How many cases in the Mission neighborhood are underway?,work status = in progress,24,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES06__n1500,1500,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",144,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES06__n1500,1500,How many sidewalk-and-curb cases are underway?,work status = in progress,7,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0012__n1500,1500,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",38,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0012__n1500,1500,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,7,0,"{""Event Status"": ""WORK STATUS = 'in progress'""}",2,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES08__n1500,1500,How many cases are active?,"work status in {open, sent, accepted, in progress}",1498,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES08__n1500,1500,How many cases are active?,work status = in progress,269,1,"{""Event Status"": ""Cases with WORK STATUS 'in progress'""}",135,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0082__n1500,1500,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",85,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0082__n1500,1500,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,9,1,"{""Event Status"": ""Cases with WORK STATUS 'in progress'""}",3,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES01__n3000,3000,How many cases are pending?,not closed,3000,0,"{""Event Status"": ""STATUS = 'open'""}",3000,True,True,True,0.0
+gemini-3.1-flash-lite,sf311,ES01__n3000,3000,How many cases are pending?,work status = open,1357,1,"{""Event Status"": ""WORK STATUS = 'open'""}",458,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES02__n3000,3000,How many public-graffiti cases are pending?,not closed,673,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES02__n3000,3000,How many public-graffiti cases are pending?,work status = open,590,0,"{""Event Status"": ""STATUS = 'open' AND WORK STATUS = 'open'""}",105,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES04__n3000,3000,How many cases in Supervisor District 9 are pending?,not closed,460,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES04__n3000,3000,How many cases in Supervisor District 9 are pending?,work status = open,234,0,"{""Event Status"": ""STATUS is 'open' and WORK STATUS is 'open'""}",18,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES03__n3000,3000,How many tree-maintenance cases are pending?,not closed,252,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES03__n3000,3000,How many tree-maintenance cases are pending?,work status = open,134,0,"{""Event Status"": ""Cases with WORK STATUS 'open'""}",40,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES05__n3000,3000,How many cases are underway?,"work status in {accepted, in progress}",1330,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES05__n3000,3000,How many cases are underway?,work status = in progress,529,0,"{""Event Status"": ""WORK STATUS = 'in progress'""}",135,True,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES07__n3000,3000,How many cases in the Mission neighborhood are underway?,"work status in {accepted, in progress}",114,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES07__n3000,3000,How many cases in the Mission neighborhood are underway?,work status = in progress,42,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES06__n3000,3000,How many sidewalk-and-curb cases are underway?,"work status in {accepted, in progress}",272,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES06__n3000,3000,How many sidewalk-and-curb cases are underway?,work status = in progress,18,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0012__n3000,3000,"In the supplied table, how many cases in Supervisor District 2 are underway?","work status in {accepted, in progress}",65,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0012__n3000,3000,"In the supplied table, how many cases in Supervisor District 2 are underway?",work status = in progress,17,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES08__n3000,3000,How many cases are active?,"work status in {open, sent, accepted, in progress}",2994,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,ES08__n3000,3000,How many cases are active?,work status = in progress,529,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0082__n3000,3000,"In the supplied table, how many cases in Supervisor District 11 are active?","work status in {open, sent, accepted, in progress}",162,,,,False,False,True,0.0
+gemini-3.1-flash-lite,sf311,SF_ES_0082__n3000,3000,"In the supplied table, how many cases in Supervisor District 11 are active?",work status = in progress,12,1,"{""Event Status"": ""STATUS = 'open' AND WORK STATUS = 'in progress'""}",8,True,False,True,0.0
+claude-haiku-5-5,sf311,ES03__n500,500,How many tree-maintenance cases are pending?,not closed,31,,,,False,False,True,0.0
+claude-haiku-5-5,sf311,ES03__n500,500,How many tree-maintenance cases are pending?,work status = open,15,,,,False,False,True,0.0

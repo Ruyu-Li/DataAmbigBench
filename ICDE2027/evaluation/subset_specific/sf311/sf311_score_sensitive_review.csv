@@ -1,0 +1,4 @@
+model,id,nominal_rows,prediction_index,query,predicted_condition,predicted_answer,reason,matching_gold_conditions
+claude-haiku-5-5,ES07__n500,500,0,How many cases in the Mission neighborhood are underway?,"{""Event Status"": ""WORK STATUS equals 'in progress'"", ""Geography"": ""NEIGHBORHOOD equals 'MISSION' exactly""}",7,unrecognized_or_extra_dimension,"[{""Event Status"": ""work status = in progress""}]"
+claude-haiku-5-5,ES06__n500,500,0,How many sidewalk-and-curb cases are underway?,"{""Event Status"": ""WORK STATUS = 'in progress'"", ""Definition-Metric"": ""CATEGORY exactly 'Sidewalk and Curb'""}",2,unrecognized_or_extra_dimension,"[{""Event Status"": ""work status = in progress""}]"
+claude-haiku-5-5,ES01__n1500,1500,2,How many cases are pending?,"{""Event Status"": ""WORK STATUS in {open, accepted, sent, in progress} (not closed)""}",1500,unrecognized_or_extra_dimension,"[{""Event Status"": ""not closed""}]"
