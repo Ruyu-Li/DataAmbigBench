@@ -1,0 +1,14 @@
+{
+  "openai": {
+    "workers": 4,
+    "rpm": 60
+  },
+  "anthropic": {
+    "workers": 4,
+    "rpm": 60
+  },
+  "gemini": {
+    "workers": 1,
+    "rpm": 12
+  }
+}

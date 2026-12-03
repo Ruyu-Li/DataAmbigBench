@@ -1,0 +1,802 @@
+{
+  "tatqa_000286": {
+    "query_hash": "9efca987a7b2eecc2d8c99086667e0d0d495cb2585c567f8f5af35e96a19a140",
+    "gold_hash": "92aee1c12e4519b7022f4806d145c2f4006f85b008890c80b89396b845e75b40"
+  },
+  "tatqa_000565": {
+    "query_hash": "c0529f3b16446b42e60e1573f8de2f0403c92eb7f389515641f94f831756bb17",
+    "gold_hash": "bc490e4ac978f86096dc73e977e562d568a58a23845b522570cd4b79378f511a"
+  },
+  "tatqa_000180": {
+    "query_hash": "a082a693241df723ba25b81393349770fa2f1de0101256bacd616c917f0ece78",
+    "gold_hash": "33b4c35800610b5f4b650290970a1221e454b690741fb55fb4e61deafa63c201"
+  },
+  "tatqa_000473": {
+    "query_hash": "a5e096d2d0294f1f91c4a9950ba57392b299e012784bf25e32c523f48a0600ae",
+    "gold_hash": "2dca252c96ab7455050ef9a65c65939a9459a4d2adf8f30a5185dca76fa8f04b"
+  },
+  "tatqa_000402": {
+    "query_hash": "271044d3cc0a504181e1472e1674e0b3889fb8de52a21b4b728f4f190d400fcb",
+    "gold_hash": "9b67b177d714ee679ca7d2a51971cc0b26db2eb6c4e2101dded3d167ed5eb706"
+  },
+  "tatqa_000277": {
+    "query_hash": "101626726cf9e790642b04ceea51427e19b6717805d0d2772fb48fc8ac535e22",
+    "gold_hash": "dc0a61df21ae9fe2106fe2b2e255fe7c60849fbed3410b8252d70774bd0dede7"
+  },
+  "tatqa_000523": {
+    "query_hash": "16a3c6b487935654b3627a0ae5d938716638da81adb8ed6b8e5b2e552753262f",
+    "gold_hash": "a629613e8a91ea600ae7d063e72f2f0159d16062141c27d3922a5b5b15e18ffc"
+  },
+  "tatqa_000494": {
+    "query_hash": "ce1d961e93ad7e468aab7e92906038f049eee905e3aa741e5e74dc9ce1782333",
+    "gold_hash": "4d585199cde7aa56172ee5404c74eb91ce19b35ee58b409f4e7f371d695db09b"
+  },
+  "tatqa_000559": {
+    "query_hash": "252c48bb254b6c1ed355069fbc8c504605fec436734a262011109d4737fcbca1",
+    "gold_hash": "8a7ded5c04f52ca90f7ceadbc67b1bb869c78f9dd843c6d606662c67949dc49a"
+  },
+  "tatqa_000201": {
+    "query_hash": "c53795132572ec3a971c460afc92c5e74a9ad0f401d39c8d7faf234e4b414c33",
+    "gold_hash": "e18491307c8ec717f700bfaa92f76d9a6a796f623352826eb65347c66c621cd8"
+  },
+  "tatqa_000108": {
+    "query_hash": "73566f0923bedfb0875abb77c7bbb153c82e7b7d2ef70f898de0e1efb3ac09d9",
+    "gold_hash": "dec0653c97d127be5585532c8920b4963146c304b2b2fbef8fb540ce541209e9"
+  },
+  "tatqa_000122": {
+    "query_hash": "6863620d82219d8cf92d3db6532df8ac64c733050939d0ea22588252710a7fdb",
+    "gold_hash": "629aa05f7d7c06e3576af23b81c65fe5ddcaf94c8c7f8cd49476b6390cb0d6e3"
+  },
+  "tatqa_000281": {
+    "query_hash": "880160478855187a39c4221aded19929ce65c1e6b632085c0db3935eea4e7db0",
+    "gold_hash": "aee5fff87e0d740b88f14302176355b4b523c7cd6bff65eefa2aa04774cf25ed"
+  },
+  "tatqa_000504": {
+    "query_hash": "9872967bd9571df6c5dfc45741fde4aad6cb6716817756212a71ff53221b7fda",
+    "gold_hash": "e746ee94ab138be4f36ff9b36ebf751fbaccdf61fae4234d723528180c8bf7b2"
+  },
+  "tatqa_000592": {
+    "query_hash": "f982f67871ab8e4b293de5f096aee28ba195ef5589cf8c0713cf0c88497de7f9",
+    "gold_hash": "a04ff92fd2172981da15a0469f58c65344fa9612fc79dd2c8ce01e8f386c829d"
+  },
+  "tatqa_000204": {
+    "query_hash": "4bd07a8f122ee6e09b9fbab897d917ff816834cbe2fc7cbfc33582e84d4e0848",
+    "gold_hash": "0d103065b92dff8a40ddcdf6b2ae30fdefe7884ebb2cb08791be287f18a1a903"
+  },
+  "tatqa_000018": {
+    "query_hash": "136f7c993807b88f8e323c09645ca30619856cbf817ffed95e5baf14c7e2015f",
+    "gold_hash": "3ff6cd317d69e05dd5491a2858005bc2cbfe45018c85a9e0b452ceb44a946584"
+  },
+  "tatqa_000188": {
+    "query_hash": "7ab9ea17097485fcf25a704aa266cb95be81f5bb8cdc7f603d54bc9970993cca",
+    "gold_hash": "999f5a731cbe5fb1f4be19b9061ae70cb17f298764a6debefc5c11ab4e7e0b5f"
+  },
+  "tatqa_000373": {
+    "query_hash": "035fc38d30ec667bc3cc0e4700e1a051f351a91fca2d6dbf1a7c1502a6c6663b",
+    "gold_hash": "2ef11d799521454339d05c8fafeffc2be3eb96928a4bb043c285362586830e21"
+  },
+  "tatqa_000034": {
+    "query_hash": "737678984941cd7418255b2b53fc1180d3fea3d3e5cf4ca364903abd711ef6ad",
+    "gold_hash": "8987529284627852e9146a28a80992f9a25641fa4d0228c42279909c8f009f33"
+  },
+  "tatqa_000269": {
+    "query_hash": "6389a47abcec5d506116c1d06bcf59124fa50d258c556c29d313ff56c4780a8e",
+    "gold_hash": "4ce6c606f81fa6cbcf693ccbf0c611299872d80c46d8370ab954eefc47f820e4"
+  },
+  "tatqa_000250": {
+    "query_hash": "ffc1d5752d554b229ae5a7eeb3fdd6fd1defb220c8fd37f3ba5838cc9c4c561e",
+    "gold_hash": "bf6e156e16ac1daf051b9cf023b599f675fab01ac5c845bb7f34a3fe79d0764a"
+  },
+  "tatqa_000000": {
+    "query_hash": "8f6cc39d29e252c0bc7405bbf6e12b05a2b74d0adaef4e1f262d5b5395deb461",
+    "gold_hash": "d9f68311020245c3454b71a15b96bdac2121efca3218bb688d73b929586e49fb"
+  },
+  "tatqa_000125": {
+    "query_hash": "15a38cdfc9d50e4446be0ccb83bef59287d0620ec822be546ff4eb5cefe7cc73",
+    "gold_hash": "ad5ab2ad2283e84eb141ff26c1a4070ae271230022dcc9678856a3cf8c2bd4e9"
+  },
+  "tatqa_000238": {
+    "query_hash": "f1dc85c8c5bf6dc80c8d89a3e63e79fa81332dfca8b77daff2992b51c3f462f6",
+    "gold_hash": "cfa9907dca0894ee7c31d1f43158d3a7d8df40d077ed250debb81245ea1794a5"
+  },
+  "tatqa_000118": {
+    "query_hash": "b95823d35414d0a0485468e31f3e12188cc89720b899b1aa107d4096bde2b0dd",
+    "gold_hash": "970c8e804808a8ed56932b4da3122f3218eb480fec7cbe481972e9c13e5dd85a"
+  },
+  "tatqa_000404": {
+    "query_hash": "9cec96f275e4e96f34cf333a37fd2abf35fada3fb58d1ade1680924b78100d35",
+    "gold_hash": "2d98e9ee51383e638fad05f1b51e49da94e37a636643c1ff1dc3ae7e2e59613b"
+  },
+  "tatqa_000103": {
+    "query_hash": "063595b3a3bef1ad75a11d8caa5ea7809ba17613a35edd712eb2531e5ccbba11",
+    "gold_hash": "e8b92b7b48fc4473f0f37bddfb588d81039635557aad0e74821c96b4b1a2fe90"
+  },
+  "tatqa_000325": {
+    "query_hash": "8a0d8e96055dcf8b4e5d835fec706cb95ae3e4d22dedb0b42238125fc7b62282",
+    "gold_hash": "4863c9f197cf7f89387b79d9150c78bd0be7b7cc6bcf87d0c6628406677c1402"
+  },
+  "tatqa_000271": {
+    "query_hash": "38b4e1fa0eacea1796240d80bd7042d55a5a916b6b5f9c85ed6e8bbf9439b951",
+    "gold_hash": "a102748452b09992c77acb1b9b60a19c626e93f5519a175befc83b91b62f869c"
+  },
+  "tatqa_000077": {
+    "query_hash": "0f9054d7f81f0fbded55bdaa509af40a8b7447c38133534e8eee6305271023f9",
+    "gold_hash": "1bf0ad1d095353cf71bec37107b4cbb36c3a80058b5a503a51516fc1b1827af9"
+  },
+  "tatqa_000244": {
+    "query_hash": "cb68122f896c4027c68b382a45c635a22a6b90c98081791223b1b9a6bff55682",
+    "gold_hash": "fcc666d99e3d0930c90817fa60b57a9fb94be816be7a5e13ab98f71e765bb8f3"
+  },
+  "tatqa_000506": {
+    "query_hash": "5e05771d836c61348964cad6957272f2722b377e8cc22144cfc1f3dc1b324d75",
+    "gold_hash": "8461cab7a5e4de8ea31e5c157d9e179bfe03bdcc85ad052b9aca77ee01bbe54d"
+  },
+  "tatqa_000111": {
+    "query_hash": "c35770cb72812e664de04c93256b85512096732a7704b6cbd36a19db3397a85f",
+    "gold_hash": "95fb1fa15a7391994143dae67834c04184bc99408ff9586ff5f4b635b47e01ab"
+  },
+  "tatqa_000575": {
+    "query_hash": "dd6c94ba4884758c7b01def0ce888da9befd2e62053f51ca0f785d027ed30f8f",
+    "gold_hash": "a58a56016e574e0334036fa7f63ecf52034ef23ca7843228ab34a76907a704df"
+  },
+  "tatqa_000049": {
+    "query_hash": "9aa0932c0878f33a7456fe955302bcd850e2e4e4fadb6fc123931bb2ae87050a",
+    "gold_hash": "2c1058e79ef6aa15460c741cb34bc697231445827822f071a7615997ae635a57"
+  },
+  "tatqa_000234": {
+    "query_hash": "c53898c55a44f0ec4ca2cb294dbaf1fff5c8a0f0fa74ea8b6080674e117b7932",
+    "gold_hash": "e1f54667003d94a88b64de4a510205394563b08ab462f5d9410f24d107fb7bd3"
+  },
+  "tatqa_000117": {
+    "query_hash": "0ff013521f0d6a5adf9066b129abeb66dbcbe9c2f33d144fa021180a2f1f1df1",
+    "gold_hash": "c14da5a9ae1cef655f66e1388616fa4da24d8a0ec4f1fe89685911e938f242a6"
+  },
+  "tatqa_000609": {
+    "query_hash": "3ab54a73684c44c7b34accbe72b8e7c7b9ba0fa4b9e884745b3717ba8b9a6c36",
+    "gold_hash": "814a84e7d1cf414e38118a81433f52bfdf9cd0bc940c2e7ceb38a251f3b65bb7"
+  },
+  "tatqa_000046": {
+    "query_hash": "1665a50833767b1bea0e4742a75eda3f664e267d1cde59534d5c4b038d53343e",
+    "gold_hash": "8fb5b04857229d82ce987c6bf4e15d2019fda8c6c91a08776c154491a0133c39"
+  },
+  "tatqa_000383": {
+    "query_hash": "fb8458d14d37c7acd47dccd09c89e73b9d8e2bd44d27051fb3a576af22e9cdfe",
+    "gold_hash": "53fd0864c181765a573eefcb5688dd872598e52c17cda342a2c1becc521d5378"
+  },
+  "tatqa_000378": {
+    "query_hash": "40674f0e389d4138a8160be7440de3f44092d135d55bdfded0f0b6c3161c64ca",
+    "gold_hash": "e1cd1295e18f0f0e86ddf8921270d648cbf0977af6a1c6e67e238eaa572b5a74"
+  },
+  "tatqa_000021": {
+    "query_hash": "f12962bd6d659fbc6991bd5b4757cb48a7487430bf1ad0a7df38dfbbf1e26e80",
+    "gold_hash": "e1d84bdae6b0ddf10046854e1b09382c82963907d9cd05af3b0fdde8f4e783e7"
+  },
+  "tatqa_000370": {
+    "query_hash": "495a0803e6b938abaf5b6f075b3c42530fb1a8ea6752214d51cf7c1cefee12b4",
+    "gold_hash": "507f259a746fa45f0c58433c0ef2345bcda8f21b233c579fea5867967ef2b37c"
+  },
+  "tatqa_000431": {
+    "query_hash": "875ac1a5dfd404e40eed6d35b501611b4e2c166a201e6d30e6bbe02dc7f78664",
+    "gold_hash": "7818a350781499abaf2d0ae22f128ec54f9294a6a176708cca2f34cdde6f7770"
+  },
+  "tatqa_000336": {
+    "query_hash": "c2ba01744e4c0de980da995d3dd31e64bdb2b8f6387210d9f85c4571dc4c0a27",
+    "gold_hash": "7415e6217cf96bee8b3655113014302097df74d761203d1fb32ae9d54b40b43b"
+  },
+  "tatqa_000039": {
+    "query_hash": "d36276c947ac4ae95f219ad56ba40b3f591edd1f40fea0e87be9c791857b327a",
+    "gold_hash": "922f4ea14587d007438bdf9b5fcf337003a51de01ff52032d81773df6ba6f464"
+  },
+  "tatqa_000398": {
+    "query_hash": "c7cf00a21f3178a141e7e62cdcf4a048c6d79e7d28809168b52397c35f2a8efb",
+    "gold_hash": "8a78fdc8c0b4e724b629f23c09f450d23e6a6940f216027bd0281befb816f156"
+  },
+  "tatqa_000105": {
+    "query_hash": "3e4f866201f05bdc02722f05183b80aafa92236b95df242891c35b9180e96541",
+    "gold_hash": "366b2f609350c71801ea0a39939a8871eea531ee9d2e9e388ccd2117ef7cbe62"
+  },
+  "tatqa_000430": {
+    "query_hash": "da3e09e547b591cb59d5216fb7cc56bc56fdd0afa8c06b30b3b9387c1b4b6089",
+    "gold_hash": "a039479695361343d95d01efa3ed69bf90b4f10800281d63e0cffd5661d4e6f7"
+  },
+  "tatqa_000199": {
+    "query_hash": "25e8ab1f4d38488585ee3a0d3a375d1199e8d4cb60c4b462a987a17696cddc4a",
+    "gold_hash": "577347c15d8e80e705e5fe14c83866132ec9618fbb84c958f07ac282d0c24182"
+  },
+  "tatqa_000435": {
+    "query_hash": "59395345ebb784bbed56586a1b20506196cc382daba11ec1a32689d2872a0f48",
+    "gold_hash": "13d0c8d9903528c6bba5940c58f629f693de808385c989608e9e8c72099ef197"
+  },
+  "tatqa_000334": {
+    "query_hash": "2b22adaf6f511fa43374bb71c8d4f95bb428d29ce31a3e3ba03648a10100b0b0",
+    "gold_hash": "9721101d3faade264483837e5ff5bd8e51b2bbd5e29436ec547758ee86902d40"
+  },
+  "tatqa_000411": {
+    "query_hash": "bac43980649f979477517ae6b279f3728da0b3db8972025e816457e22550538a",
+    "gold_hash": "d37ce1fc36f5ce8dc368d7b076c0b4c48fbad82449950c551733afe3883e3702"
+  },
+  "tatqa_000463": {
+    "query_hash": "164a8246edc8dc2d8a182b66ff0a4023bb6c71894332aec5b3605bd8a0df3002",
+    "gold_hash": "21dfd91eb935d9a6e3d6e416761352be9797ebed74a5dd9e79fdf755b2e41beb"
+  },
+  "tatqa_000390": {
+    "query_hash": "c956f5f88288e830def0c42fc2211fccba2eba1177aed6790114b3c4438e96d9",
+    "gold_hash": "3c7543f61c7f2a26e13111c55e5b5903602c42f4bad3cb527875512d561ca115"
+  },
+  "tatqa_000052": {
+    "query_hash": "f189c68161a9c4ca7f16a6f7ca260c958090e2e101ddce91a1610cafc915ff1a",
+    "gold_hash": "8f5bcea589c00ea71b40e10424ba81d5e83947df7f3608215e461c556a97a245"
+  },
+  "tatqa_000414": {
+    "query_hash": "a1ce4881c6fc18fd6093298e77caa2a79d76ec309860067eab6be4d8fad41ff7",
+    "gold_hash": "ab9b4cc9fbcaee66865750da2bb142b0f487f9960238ba3f15240799702d61fd"
+  },
+  "tatqa_000607": {
+    "query_hash": "59e5f7e933e912c564675473ad466b7d1deb361648da9640b791b5b93b124392",
+    "gold_hash": "f4d49fc383d4e5c872b79a29c3ef9ff95406692710ddbf80265ad673d3e10632"
+  },
+  "tatqa_000296": {
+    "query_hash": "2fdab54fb46e157808d16d39ffd4effb2b59935f02159cf16dacc61c5b3ccaac",
+    "gold_hash": "eab6e31809787850375d3b796d4a2cb454ab54ba5fc88437326681384842013c"
+  },
+  "tatqa_000367": {
+    "query_hash": "d6cd5f6736445ef23f3c11e706f6f759386ae04905615b6662188e5ae0538fb5",
+    "gold_hash": "c9133e43475f60920fb9421aba33dacc18a66604abe0ecd937d0d24b82a7aca9"
+  },
+  "tatqa_000330": {
+    "query_hash": "ed9936d7f5eca46386c6e395807b95b6a321f742923f756a6137655c51203000",
+    "gold_hash": "e8d3ae1022d19f27677db42a28ea5f165ab12bb4f323ce5b6053be4f06a43b40"
+  },
+  "tatqa_000104": {
+    "query_hash": "2a8c2f75b3742a909401eb62269dc29dd86d357360aab711557a1d3f2b64c076",
+    "gold_hash": "aee7f11469fe108192505ba5697ea217a7dba2fb91c797cb55172c04312c803c"
+  },
+  "tatqa_000289": {
+    "query_hash": "49537298c502531b40eb9179f40ceb0bcb27685173907b16c6447d9b1bb33374",
+    "gold_hash": "8f689e6290ee5a39be85a60dc39e501d2516998bd9d1a238c4f4e8b797403a13"
+  },
+  "tatqa_000326": {
+    "query_hash": "9c88f9300643c742abff6301ff5cf001d0207217d6b7c592bbb1e69af290be70",
+    "gold_hash": "a1d79075cb63d608a622d2364ffac3bb8f348e518f4f3a2c3cdeace6d5225212"
+  },
+  "tatqa_000394": {
+    "query_hash": "1fb4be133ae5fa17b8d9084b490f9c66e70e59e5772e6624020f781bb8f27e1a",
+    "gold_hash": "7d048e6590984e3037a98c13ad55945658a2d58b73fec3796afd8a59dee76e7b"
+  },
+  "tatqa_000311": {
+    "query_hash": "04ee2cfd624982c83aa185d115f207d98005477f01b383be497b9870c19f11fb",
+    "gold_hash": "12d382e2deaf1fcdc972b0350ee150ef742acc2713a16c9e767e4366d341def2"
+  },
+  "tatqa_000011": {
+    "query_hash": "86a9d4cdff4443ed3ae4f2aecce562f43572e7401599af43804189ca6c96a856",
+    "gold_hash": "98e7b81d12d3acc29f27ab0b7d6d6227bb44a6abadd7e4a094d9ed9bda81cfbd"
+  },
+  "tatqa_000015": {
+    "query_hash": "22978e9ef55cad65f226885d261b2e9593205762de79d54f35413470d3e56dca",
+    "gold_hash": "ee33b7fa144f588c9814a783fed9475ce3d86514f6b38c829cebd6b94c428413"
+  },
+  "tatqa_000126": {
+    "query_hash": "2173b479bf00d7efea214603923858d1cc23a5e19bd6de9d13d3277cd137d4b7",
+    "gold_hash": "4dd9bac91d80ca63bc65150e8f610e18d5747335693c154a46c479213dfd2421"
+  },
+  "tatqa_000353": {
+    "query_hash": "d2e62a8e4a1cf626479116c132503b1d6c052c3a8afb5c4d113d167c4a22b879",
+    "gold_hash": "83458b68a5197309621aa8bda872b1a83bf07744f389f63544fc32d7dd25d472"
+  },
+  "tatqa_000602": {
+    "query_hash": "fe23a5c795d908062f2106fb15d358012097da43a741b9245d13012fb69d174c",
+    "gold_hash": "c3aaee1c4f156d0e3a538be9c6641ab5adc9840abc4f17e67f5e43de67503e10"
+  },
+  "tatqa_000212": {
+    "query_hash": "d2693df738866c370fefe017ccc5be85b61cca90508338722b453440a7736870",
+    "gold_hash": "62d40957fb725d72d495047a40eb0b28b0f0bdfc40ba172246341fb6b6574729"
+  },
+  "tatqa_000006": {
+    "query_hash": "433068ce6240ee74820bfe132ec48e66cfb2b83d0f3270839dac0b01e9a293aa",
+    "gold_hash": "d06027d216d4364f5651e5771624c3d3bbfec875a9e65c1b8be7fa6a7674f227"
+  },
+  "tatqa_000554": {
+    "query_hash": "fa6f6664f06b6b0e349b67afe0a4215bdf862bba1a61530f84a9b88d1044c32b",
+    "gold_hash": "301d6f635a1a4104bc8ca3c05ce1b14a54ee210f6354f4d30feccae05e6b3ba2"
+  },
+  "tatqa_000230": {
+    "query_hash": "95d47ea12dc3cf0155fc0094de20e907e831c3d461bed1af6d9f86e94a73e5ff",
+    "gold_hash": "c0ff840333177daa9454c44eba9f21cd7f18d42f2ec8273423ad5916512e92cf"
+  },
+  "tatqa_000043": {
+    "query_hash": "0aae53434a23fb28b1d3fe9593911abb779ef3defaa9f86cfb4ac104ae533adb",
+    "gold_hash": "085dedc621f295a0d935a6a5d4a8fcf801077e65790e75342b0c033a08f8ffa4"
+  },
+  "tatqa_000140": {
+    "query_hash": "3c25fdcb7cce019dea4f23519ccdde02678e547b1450fdb0ca0db4575692ed3f",
+    "gold_hash": "235698d8721c44f2dc9ce067b8c99ac61542db11d267c5fc2485f045e563bd79"
+  },
+  "tatqa_000468": {
+    "query_hash": "2b8a60bad9e4fee3fbc1a596ffc3376f1c7ec41dd7d543b7f5f86fcdeb1e4e11",
+    "gold_hash": "718fa5c66adcbf8d9ef9d6ea1072aee23121020cf29a2e7171a8744badb19165"
+  },
+  "tatqa_000418": {
+    "query_hash": "5eebeb316521c90477729e5158d68219cc38e3d3535701471e9844edc46a8996",
+    "gold_hash": "084fb944360607152ae43faae419510dfffa7d5519966fc68f6554f841ecd5c8"
+  },
+  "tatqa_000532": {
+    "query_hash": "10e11cd222fd6b145a356f3b04502505225b388f94b06ae80ec0a58ea833b646",
+    "gold_hash": "ad919e62dafa078737960a411bcb51fc208b534dcbd4e930e716baf66a9fcb44"
+  },
+  "tatqa_000009": {
+    "query_hash": "66e62766931b617050a2935b165fdb5fb564545cbe8fe3d020dd71744af0dbb6",
+    "gold_hash": "db0654a97f35e74f341f73ffd1c27b5375ab9345443e35c88c41c04290bcddfb"
+  },
+  "tatqa_000510": {
+    "query_hash": "a5f259d52c970a38f44622c435ecb7bf67186f4a9ead837291e70756a4f0ef22",
+    "gold_hash": "97555e4e80ecefa87ec8dda270df91684402e59ff21f63995b694ffa574d4849"
+  },
+  "tatqa_000163": {
+    "query_hash": "587a8695952073f55bd7fa6f40e9cfa6bd7d075156c4a2f163d06f8f1e2d8c15",
+    "gold_hash": "f47c1baec24f70629859746a4ffe36294435b4bc82d80573dad102d4b6b51421"
+  },
+  "tatqa_000114": {
+    "query_hash": "2f4bbd531e15482b7fa988173e9d9605a878b31ef7985d66805e59ab8835ca3a",
+    "gold_hash": "f98a46f945bafa23e1e60e4fe07ac176d45b52bffa2e9d284794d65490bbec86"
+  },
+  "tatqa_000601": {
+    "query_hash": "a72e67da34a69b6695ffc2cf56fc4b297a16807e69d75b214a5b955192649aa2",
+    "gold_hash": "a831d068f40f76bc0f0d1569c7849bff5e0d0cc4cd1d75298e518aad6efdada4"
+  },
+  "tatqa_000208": {
+    "query_hash": "68fe1625c18b21b09a9446b022f873429509c256236fc1b84d0e2323aa8e9a3b",
+    "gold_hash": "f761382a60c3ed436b70a56861260b1d916cfce70c311a1f861194c1ab7c7c1f"
+  },
+  "tatqa_000364": {
+    "query_hash": "0d795bb6f4dac9ee2335f875cf5bdf3c173b08b6d6ba011e2fea95f319254cd1",
+    "gold_hash": "19fc2ea0451718cbb93f61d1cfe9ee23866076e673032f3864cf3505d5aa3fea"
+  },
+  "tatqa_000451": {
+    "query_hash": "7dc04a27b7d3a0b34a4b83d0c8dab661bcee53622931b5c353534b23034c4749",
+    "gold_hash": "5233633b863f66a5a71d1eac775866baeef6336f5125deb7679bd6af9cd14517"
+  },
+  "tatqa_000305": {
+    "query_hash": "19170fb2789246183e1afc43759986ba3dfcaba006184ade52bc6d56f45a99e4",
+    "gold_hash": "c565ba45bc48dfcc8e5250d6578f781dd1badbfe6ba807852b345320a0c572dc"
+  },
+  "tatqa_000297": {
+    "query_hash": "3b02436567701ab1e614807ca6f5d732ab26a49ef42b2ffc7010543429eead18",
+    "gold_hash": "6b2383cb65169293628c23d5bfd09ae78edcc4f030597ff019bb7378a7dd6a19"
+  },
+  "tatqa_000412": {
+    "query_hash": "646a1e8181ec7dc9c352039c961abe8d4f349242aa62f15bd7537d3f62890ff4",
+    "gold_hash": "65547ad7354b76f4f6ca93fca61d9f8c1b6b53e2ab09c6138425b1bec7b42a77"
+  },
+  "tatqa_000040": {
+    "query_hash": "55a8b6064a069f4135060a45967a4b8ad474bd4f205afa42ab4903e7892edf64",
+    "gold_hash": "52ab155e486bf1f8a36404f1fbe7e881f0bdf1a2b73bf59f2c134594f07f3f3f"
+  },
+  "tatqa_000050": {
+    "query_hash": "06679f8ac8f9d44dd169f28907c59b93b1998e0c95dde6ebb4e88838fbadbaa0",
+    "gold_hash": "bc85e8c91f214f961beaf659c1bc5abb0a58286357899ac7d8f7ef044419a4f8"
+  },
+  "tatqa_000352": {
+    "query_hash": "f329f17236620c8b3d62f08702ef3dbfd6567db3f46661f93890b3e2477772ee",
+    "gold_hash": "4fc9a0c074212a29eb624604f5aae1eab7ba9c6b6b04f9fc2006e12e1cd770c6"
+  },
+  "tatqa_000332": {
+    "query_hash": "549736a6b55828ddba428fa3022bb9bf73166dad4e37338aa17697575abe1fd4",
+    "gold_hash": "6281288b4d45a334c5918902bce676624e59c26da77094d4241c8eea64a559cb"
+  },
+  "tatqa_000130": {
+    "query_hash": "bf26a6d849ec387ae8afe4547d1c07a3323b82a9b5266dc55f1b346f44e65522",
+    "gold_hash": "8ba911850bfb787dbc8441fc892436c0165b17f558c0482660b4f541e1bd819e"
+  },
+  "tatqa_000121": {
+    "query_hash": "53a572a532f231d99c94b1424abdb25860facef4eb96f82e261743fd50483ccd",
+    "gold_hash": "14a50d066969423a05fdb15b0f4aaace7ddf51a9ec658da07ac6b50bd13ba63a"
+  },
+  "tatqa_000396": {
+    "query_hash": "ad92e35062bf6236b4e784b3309515bf70b19d32a88194168bfee711756a3ee2",
+    "gold_hash": "b7e25fd79b2de9f1e3e1ba0a8fd59e617f4280648db95e0a0782c5e491bdb3a0"
+  },
+  "tatqa_000037": {
+    "query_hash": "a7d958360326136bb80fe104a47af2fc912c5694b51b63b26f343b4c2766dcb5",
+    "gold_hash": "84e10fc9deb328e8eea67772e2dd25ea7278af6114b1bdaed9dff82a903a6698"
+  },
+  "tatqa_000057": {
+    "query_hash": "533a724dc5faa84afac35c5c6931b0399aee1ba4a0ddad3b3787872d70390b1d",
+    "gold_hash": "9c2d82bbf53607580e8b539d802316d4d841d0d1a14d02b3d3c543e24b3be12a"
+  },
+  "tatqa_000228": {
+    "query_hash": "9821ca21cc5e784234c0c0f44bdf02ee2f4dc6b17cd7d018b94dc3914bb6b39c",
+    "gold_hash": "f0d8574b36bcefdd0e176e25de139a6a0de6ba18ad6042d3a7f97ae60b6b141e"
+  },
+  "tatqa_000162": {
+    "query_hash": "24ab2c38f6fe90c740d976bb20c4069cdf9e2c11007299607029ba9fa295758c",
+    "gold_hash": "7a434e15307d3dfa6fe3b48f3f051be720a2cec7b4e4e6803ae5205352d7fa2e"
+  },
+  "tatqa_000004": {
+    "query_hash": "2a413c5eafa233c9a7194cd963958303287abe571e53cb7bbb7df901099be8fb",
+    "gold_hash": "71b38db1c98698cdca0a2572b2e41f9353949b0bb294e828621ea8e476716190"
+  },
+  "tatqa_000415": {
+    "query_hash": "76231ad93ecef1a7e30e8376400f223e907a2c3c98bcfb35b930c0bca7a883e4",
+    "gold_hash": "aa8b59a76f6bd2a2db4041cc03cee637ca1930f03ef435bbc44eb53df9a2a46b"
+  },
+  "tatqa_000035": {
+    "query_hash": "aca0ca5268926e0a1b486d811727954beb790a8a254234e9d10f2b898069c4a0",
+    "gold_hash": "c845e5a330028c49380de56bffd33666925dffecf94dc2053c4660cf5d04bf7b"
+  },
+  "tatqa_000447": {
+    "query_hash": "0260614e8772d989ed1e7a4760a1ea39f6aaab56efd9d16e950f77ff76bcd740",
+    "gold_hash": "d865d9e1ad95f14c58610cc86a1f63e42b01b76a81fe13d4dab96b3e52ae6a2f"
+  },
+  "tatqa_000169": {
+    "query_hash": "74b4083e05b9d0bfccf38d18a7d7cba2c65f80077947c5b76d047143974eb2fc",
+    "gold_hash": "6264c965b1425c6d5ea97019bd30f363f79109cfb97c9ca15bb8874bf8bcc144"
+  },
+  "tatqa_000372": {
+    "query_hash": "422c9a1683d5911bb2c958ab7cacb9cbd3e5c21bb8b839e89277067edde2a283",
+    "gold_hash": "e8f4e0e88dde8fe4d3c362b27f3adc536c0791457cef967bc4c6a7829872e459"
+  },
+  "tatqa_000255": {
+    "query_hash": "710f59d0a997452260f9aba943f9652a606aca8302b6c207ac6d0dfe615601e0",
+    "gold_hash": "616ec5b8012a6899e6be700eb1cddb95da6b0e5b755805d59076c46158a33df4"
+  },
+  "tatqa_000320": {
+    "query_hash": "6617a517dfe64cf7a74a51a4e7460d089b414cab2c317f55156ba66b5e4b2ed3",
+    "gold_hash": "873426cb9b343d9900245cfa03d3b2a78a642fa570b4df6d70bcacdd532137e2"
+  },
+  "tatqa_000001": {
+    "query_hash": "f895960ed2a0b63d48373e776bc5e2805f44e550791dd3c2e35c2cc9c96b5e9c",
+    "gold_hash": "7537605fd769760e18fccf5bf665c83174617d7e7d8ed887b6fcc67412fb6020"
+  },
+  "tatqa_000279": {
+    "query_hash": "72e890218247e0575d4cbd2b7d588d2310576d655ebef554447a1bd83ca21854",
+    "gold_hash": "f9dbd96d4d7d7869bef405c45898f65c25663db1dd86ed8331edcf5dcd0e8240"
+  },
+  "tatqa_000342": {
+    "query_hash": "19a4280b67b50e8b1f967199aadfa300f1d9ca1c9198caf5872b7c3bc10161b4",
+    "gold_hash": "c756138ab611acded7a5d94c51c613cc52512b4b69996cfece07ba593a5c54f1"
+  },
+  "tatqa_000197": {
+    "query_hash": "b32fbe61cbb66bca4f787689ce1f2ebca916ae7b85ce68bb67c1ad3c68253426",
+    "gold_hash": "c5480a1e441e40a42b96c5ab2bde229fa06b8c5178bfcb920f12485f5bd7a044"
+  },
+  "tatqa_000316": {
+    "query_hash": "0305686e561527ffaff6d343ab45b56a37c006f4d852e494bee901669d0cf178",
+    "gold_hash": "0280e317904c42b075c596e29b38f21b27094795f8be9fcc026380a11cb1060d"
+  },
+  "tatqa_000002": {
+    "query_hash": "0fb0311636d2ef0ecbcfd4ad2570cf3f6a88e2b72f8950143c4b13774a9cc5ad",
+    "gold_hash": "3f4f8edf12b7710a4be7070096a990dd2a4dc79ab00289adad2d908f15f2ce60"
+  },
+  "tatqa_000083": {
+    "query_hash": "d09a5fa4c6dcfbce11fac21c729173331340718fe5b3bd78e3b8a5ddc848f004",
+    "gold_hash": "cef0493ac8a0d630d1b5d53e06cf02cd0a052803df6dd232e1792eb763d03c83"
+  },
+  "tatqa_000313": {
+    "query_hash": "3b87dca7f7d864569bfc00bdbd270b10f36bfa546063c09a3213957de4aa17ca",
+    "gold_hash": "a9ce8375c6151b9831513a22b130dd887b79ff3c15c4e60023668aac93de66ad"
+  },
+  "tatqa_000382": {
+    "query_hash": "568f4c8c6bb8a7ffa8eeae63c950034d3efec38c7e91586c578281e41753e436",
+    "gold_hash": "22491844c7b70f2dc3b8597e45dab1bc4614e9ff0fa65b14db57433a31c7f706"
+  },
+  "tatqa_000012": {
+    "query_hash": "94c071e5e0b045ef2e3f6fb9409ee67de4fd90cebc6791fc07905fb636a6af93",
+    "gold_hash": "23f09be1a2cf663f25b0846557805d5c03dcc04db26d7295340938a32e8be9ae"
+  },
+  "tatqa_000464": {
+    "query_hash": "20e741ed107fd83386250941c009ded0488a102ca4455cfff903c35368226df1",
+    "gold_hash": "f642cb894d0941553aafa220284321b9c9546ee5b25cbd37331cebb5eaef5251"
+  },
+  "tatqa_000434": {
+    "query_hash": "1d4ab935d49981da48b9d54021902e90020465102f0b0d0b715e08c9889fd5b4",
+    "gold_hash": "9a498042eb7925a8b5b2223130ce819a47741ed812b590bc75eee6dca8a5a725"
+  },
+  "tatqa_000128": {
+    "query_hash": "6eec9bf8ad16c7a65efa9598136ee6c0d031f8dcaf03d6d03e0c252e413d60a3",
+    "gold_hash": "3fe802259e8494e99d60ead29247e00c821de7e3c4ea48408ba7bdcd1c9c3a6a"
+  },
+  "tatqa_000024": {
+    "query_hash": "00c914af56416385977bd27e06e751e417154dffdaba33987bf5781bb58f1b7a",
+    "gold_hash": "62d09af55cd23eb39ab8e12cbd021c07afda290fe57a9a7226ecfa4dc918cb21"
+  },
+  "tatqa_000327": {
+    "query_hash": "8ef8b8d154cd593a3a1c62151d8f952244ea7f8326a654553c5d0fe05c410240",
+    "gold_hash": "a5dad42dbc7a52bc28a91b787b5192c25cb6ff8fc946eedca6649364a1d9e119"
+  },
+  "tatqa_000217": {
+    "query_hash": "73ebf5dd546bd58ad5b13a7db286e4d30a4720ba4b0f32283c2437afd0b0c0a9",
+    "gold_hash": "8f06450cce5f4ab7acddc475b28e87c859522f6049f42f33897eb1db84eaa2d1"
+  },
+  "tatqa_000422": {
+    "query_hash": "a803b4150ec4243d0d39998262906df4f38b17fa7bf002f550b07426e0fdddd9",
+    "gold_hash": "b44a80de20da6be4419acd68fdb25087fcfa97c17ec82b28d40cc161de6b1f0c"
+  },
+  "tatqa_000120": {
+    "query_hash": "8db1735c638e590cfead72d9ea3c11d9f39678ff726264e99cf3518908b1d15b",
+    "gold_hash": "07b31a0013f4f738e3845ba00ae29291754bf1e7f5fabbbed8fd9e0526effed4"
+  },
+  "tatqa_000298": {
+    "query_hash": "49de40e5d7071e1700227d81c2d5387420adfdccbd247c8104ac71aae78657af",
+    "gold_hash": "7aeda922aab228c805bfddb9d88d526fee64b69363e502957fac51f98e19131d"
+  },
+  "tatqa_000262": {
+    "query_hash": "0c80453c386c9905f2cbd37626db78dbfe2eda719eb5549220f9d16d469f650c",
+    "gold_hash": "40ab50fb7973b743f91bb5e7514f6d9e923603ba9d66fe12c3e89076a6ff5311"
+  },
+  "tatqa_000517": {
+    "query_hash": "a6592310700189546d7a1f187c5877e299c2c72542912fbc8d7ce8b7e6dd957d",
+    "gold_hash": "765478f4a34f636b86fb6a6d349bc4b4375a4892e48c69c141249ca6590a1b4a"
+  },
+  "tatqa_000014": {
+    "query_hash": "8f31f187a5d0c0f6b7cf0505ecc4af42099cd1f3eac1130e8bdabcd352535028",
+    "gold_hash": "7200d54266537d289f1cd6f7f967336bee7037e0d2b937dba46b853c033ee777"
+  },
+  "tatqa_000044": {
+    "query_hash": "c31fa9d258aeff80d254cb44ab70b43735264e4ef1debfb523aad60c5ff84480",
+    "gold_hash": "f65a46145d6fd3bb610cafcc0a09b7d9e7671a4b4871befb22add41438c87a5c"
+  },
+  "tatqa_000346": {
+    "query_hash": "89d33fccdca1bdf721691f11a50223ca6c00dec5af5ee93a82834de0460696e5",
+    "gold_hash": "f4c966241e456057f2362d9970e3609fbfe08647c2206af97631d43110e0465e"
+  },
+  "tatqa_000084": {
+    "query_hash": "1f41557088339d5b7d64cd4696bba525cc011023a83653a6eb2d9f7ce0d2af99",
+    "gold_hash": "b3d2bf51b2597308f434072a2911bce296fd2879c22c36571ca953c81d7322c3"
+  },
+  "tatqa_000195": {
+    "query_hash": "1af942023b626c16587d12e81c5fa2dfcc153b9a7c2026dc663a2cb4033cd799",
+    "gold_hash": "638ad81f9b144b7a38a74d0bfb56e46ea9492d881547d0d2729208e306b543b9"
+  },
+  "tatqa_000553": {
+    "query_hash": "c7b63ccd37b79818de5a9e4e995af89783aac1793a007085d83e403055ec2eb1",
+    "gold_hash": "be08b0a2cc8e2c4f68d4f8c7201a5e0364975a3ce2517ea7bbe7539aa1f48308"
+  },
+  "tatqa_000558": {
+    "query_hash": "0af0b4f53b53730ceed6efcbab3a5674517349069c8c4d674813269fde36b502",
+    "gold_hash": "3dd16fb74538c62cd6cf703b0a14f95f5be4ba90a34b186abe2cf59e616ce07f"
+  },
+  "tatqa_000139": {
+    "query_hash": "7967912b49c9eefa68d247c6193c2e28d5e82dc3a03ffa36791f5fceadaa5f6a",
+    "gold_hash": "6f91d93cea0939a75c71df7969450c8f28069fef7d407b54aa6073f48c8860cf"
+  },
+  "tatqa_000596": {
+    "query_hash": "50e676fefaca084a2bdc7a733bd73864d847f9986a62e2a6a4d96a270f24ca19",
+    "gold_hash": "44911104320c200695ae0c5c12045945e2f325c9594b828c4fdd9ab4034f804a"
+  },
+  "tatqa_000193": {
+    "query_hash": "3ba3eb577174d782dbfd543ee2b4a5777e6b953eab19b5f257f7ac4f966b7f6b",
+    "gold_hash": "dce37a7f94a4c71726542476a7e7c3bc7d1a87b8b0447506f6b9f0b5dabef924"
+  },
+  "tatqa_000444": {
+    "query_hash": "8ce4795ca6e2631097814bd9078ec4ca1c51995f325c6fed270e5a0806152a58",
+    "gold_hash": "baa082460de1bc9df0b161d707b33f2cb11f7badb864ebd403ed17507906c21b"
+  },
+  "tatqa_000594": {
+    "query_hash": "c44c3c27985862aae4c8dab7e9725837053089295f8b70f8963727278a968930",
+    "gold_hash": "6c2f15a04bc80699fa2971b78d3dcb0918af8097a0f34c5e46617c4c03f94d9f"
+  },
+  "tatqa_000338": {
+    "query_hash": "c5fced44ba5b5357e2309579c70fdfe1ea31a4c00467aeaf41a07726f5e32680",
+    "gold_hash": "2d44b33a7b7f82f5e7c7f91cccfdcbcc1479ed412f33a71c5c1def5835158f62"
+  },
+  "tatqa_000524": {
+    "query_hash": "e7f9f9f5255b352e32a9babdbdf7cea22bfdb02430b8afd9ace18cb84ddfc04e",
+    "gold_hash": "471e5e1b870ba0ff1090cc50fe1c0a7cd50e6d4b5c65cec552b6be44408da946"
+  },
+  "tatqa_000219": {
+    "query_hash": "ed746909a657e170edb70630c4eb4f6aa982c00216676b2e62a82ec3d847d822",
+    "gold_hash": "5d1a8c365ffed860b8b79fc812bf31550d21486b8e08b559077c60a44b271d02"
+  },
+  "tatqa_000480": {
+    "query_hash": "f4ecb12c9da63861f17d006e2b4cb081232885f716a4f87663f41e90876870d2",
+    "gold_hash": "a9839abe28026937e6cbc606bef7da209d541c5f06be43ca94f3dc6989b0adf8"
+  },
+  "tatqa_000590": {
+    "query_hash": "358825d1360a32da32e189376c38f87561451ef196395c5857b859bb5ee8b84d",
+    "gold_hash": "bf13f6f8c4bc61c866e0b3cbae46c7a6e2f31cae9006575ae4166c950da5daa8"
+  },
+  "tatqa_000561": {
+    "query_hash": "967dfed6f71b5b01aa3ee5280ec218f2164cbae88666c6d4af1dc90672bc0bf3",
+    "gold_hash": "32c4ea10fef95768c47eb0c4138cba790384371fa50a696da0d80ccde0fd1641"
+  },
+  "tatqa_000149": {
+    "query_hash": "222fdf47b565b9202d44a2ddea8227ad5685e6763aeeb08c77b8af218511c737",
+    "gold_hash": "654ac2ce89bba20d884246c73a06fee6ea1bb3e28ef0ad7f4d2f85820512b7cf"
+  },
+  "tatqa_000549": {
+    "query_hash": "da0190c4c9dfaff3a58d7a6f11b3bb3eaf9066fb5b3d66a7c045c8c91e5f787f",
+    "gold_hash": "c2147abaf4349f58d7dba41aef0a82e83f3d111fda4fa474034bcdf292b8130f"
+  },
+  "tatqa_000537": {
+    "query_hash": "3ad3439a961e029408fd84e47bd0330786ef23934e570d7df5215adb7c9207ba",
+    "gold_hash": "6e062eadbdf98ec9a6defed8c7648d3229adf9a3396da875bb3087d96914a72e"
+  },
+  "tatqa_000183": {
+    "query_hash": "ae8571ecbb2d9b15952df3aeb1e95967b7f7559fb5f98b06f1c1547fe18e8cea",
+    "gold_hash": "69550dbe1cb87dc166c31554524e6d1d0bda314af255b9a2d58412d0e4e2e3e2"
+  },
+  "tatqa_000200": {
+    "query_hash": "67b86f18bcdfd4757362f78391077e1299182aacd2f234b1794a6ef64180d2c0",
+    "gold_hash": "2bca53ccaf52031cbcfcd11b57c59121ccda6cafd268cfaeba658bbe2ae5988e"
+  },
+  "tatqa_000534": {
+    "query_hash": "d40333a9ecea3af2256755f3161a27d73a9cb1ddbd85c8a0ae5754de54924dff",
+    "gold_hash": "dd12fd14b7367c0ce9b03ff14498cb706eded259fc8f7a0ea9aeb5366587beb9"
+  },
+  "tatqa_000171": {
+    "query_hash": "338d002f4ab73a089710b5517f443e4201dbb1e5eae9904db6c275f2da0ff314",
+    "gold_hash": "8847d597e0da9922126277e4b5eb88dd6e268cfc0e8fff840f9f01c4bd34ec7d"
+  },
+  "tatqa_000254": {
+    "query_hash": "70151d444d6c388e67768654a5c5f24c8bca84dfcb02bd3d1e80875197cf9a83",
+    "gold_hash": "484e1a8fd12acef08fa630582ce94329b707e0fd52e04f71439b60789a69f4ac"
+  },
+  "tatqa_000521": {
+    "query_hash": "7f02067964bfd158a5fdc8578aa78edcbc46da81dec607b1c0b6c923a9f2b525",
+    "gold_hash": "add3bcf6310876490564cd4faa297632e5efa1adbabe9aa2533f86a137052f88"
+  },
+  "tatqa_000527": {
+    "query_hash": "677f0d3a3a65c37c581deff4a04f5f950c9c9f30c28c2efac9a64977a4368a7f",
+    "gold_hash": "7515350e9bd177e31e7730c9768dd99feb6ae784de3aaec9e5ffab768e23937f"
+  },
+  "tatqa_000109": {
+    "query_hash": "3d58ed3e9c9ef639165911f6ea68750ca4185d7d2374bd2be1527ea4b6a61b70",
+    "gold_hash": "1153e7018ee2b5db45f78078e311c18acad0ba2ea4776506e470277e8939589c"
+  },
+  "tatqa_000094": {
+    "query_hash": "72f440a65616957347dbc79118cbf0e73c7974ac710cbc515c6222bb0fcd6f96",
+    "gold_hash": "7b06265c5a2f4428639265f95f31897c36ba474cbaa6c6b465bd4a0ff701d045"
+  },
+  "tatqa_000351": {
+    "query_hash": "8cd4be2e8dee57ea6439e64a84e9bb45348a91725dafbb4a43c512065df9d9b4",
+    "gold_hash": "9743f4acf845cb69f7e44d457482e4cac7a6bcea97e6fa1bc91968d7414a047e"
+  },
+  "tatqa_000270": {
+    "query_hash": "5521bf72a816f91efff0baf9346526bde05398ac83ec8c6a4e0b98e3a9c5fec3",
+    "gold_hash": "03086119004b6a2bcf724d7ed71289a446dea807f84676a5cf026bf9e1ef66e0"
+  },
+  "tatqa_000406": {
+    "query_hash": "78dfa43170f9f079da4ef927dd0385f70e6e71a0380746aab26e1da65f2fe84d",
+    "gold_hash": "3f25723d216e0d2d61c8161596704ec37632cb7d729c6143ef863ed4066d38ef"
+  },
+  "tatqa_000235": {
+    "query_hash": "2b49d56bbb2f340c8b96a753c583a73b9e1a2807a6fd70a21f22e976938feb01",
+    "gold_hash": "717596056673eaacbde379532eb57dc6749363caa5d38f6030970b82e11d099a"
+  },
+  "tatqa_000237": {
+    "query_hash": "835945f7374aa7024a708171d727d042e86a69a0e34a14ee2c5a3a7c0feb603d",
+    "gold_hash": "f0b157417d45f2922f2558e5a33a1d259a69c4e67d0eaee58069d365f61bb186"
+  },
+  "tatqa_000381": {
+    "query_hash": "2e56e8aa541c79f9a4dfb51312b515abf40c6beddbd7f837eca76722c0da97e9",
+    "gold_hash": "9762f6351f3fcaab8a3b99f7a068370040c2f4e000b32936a94e44430bc3f6ca"
+  },
+  "tatqa_000166": {
+    "query_hash": "ed3329e90409b726cde864ea20ebf4bd42a8328a28424bc00b1857d38f61c517",
+    "gold_hash": "c361221dd6222423fb0e7c4a2d8f389ddf5cdc4ae26c9b0c40f1080f0b5698bb"
+  },
+  "tatqa_000263": {
+    "query_hash": "d8c75a2a82fd1abfacf5b5f3716e9573cce050a17a9641b1fb95f62bb059dabb",
+    "gold_hash": "c67b9a40e69d352acbeef219af7d163a11e6e339fdc9bbd4fee4d46076f39bb2"
+  },
+  "tatqa_000252": {
+    "query_hash": "a245e44f8e392d2d7f320ce7527521cf9e30ac136ea7972ccebcf8d9f0798eb4",
+    "gold_hash": "10492aa54853810c541683c6e8ba1d7257c992a8fd54f6527a07a190b74a9344"
+  },
+  "tatqa_000060": {
+    "query_hash": "ab92918f54a8c44ce76b8d0db897a90586d2be9c06fc972fe9fffe47647e74f7",
+    "gold_hash": "8dc6d61a5f7d938cd95e2233bbbb9857f5401c27f891e924328867b286d9bbfe"
+  },
+  "tatqa_000078": {
+    "query_hash": "35e99e0d19449ddc3ace58e6d2fd1bbe47b5f18187bc51c66f3830a5e39067c5",
+    "gold_hash": "6304d0feafd7b20f6e31360b9d67749c24def97e1f711325e3470a64cd8eb2d0"
+  },
+  "tatqa_000335": {
+    "query_hash": "fd78129b9dbbf4ff1e334b5e876072849862c9278a97c84724699a97b4fcdde2",
+    "gold_hash": "eaac762a8c1c83fe5621086dc78db75f03f6894cc32187533a9d3ff1f88d70c7"
+  },
+  "tatqa_000497": {
+    "query_hash": "f00159badaa4b4443537e989663372b2f6c8ff8a4e937c9d2811c16f97cad558",
+    "gold_hash": "70b33df45c59f926e8fde2609df7fd4f5c868e7fbe29827db71da7098f1fff25"
+  },
+  "tatqa_000184": {
+    "query_hash": "72750999767cb226fa3f3d8f1937cfbb79b61eb7e9b3d3adaf03502c7986e65d",
+    "gold_hash": "7665f5a809c165c8bd66518a58acc5b9bebe12a55f9b6597bc10d3ff82a8e45b"
+  },
+  "tatqa_000221": {
+    "query_hash": "167905ec870e6c4a6c3020ed298c4564b8976d1ab4de7182ad5338139aaadf10",
+    "gold_hash": "9e148b40538e019793df0b6089feae2fc7749415f57cf38d746ec67119f99e6a"
+  },
+  "tatqa_000158": {
+    "query_hash": "a900711c28693ca365fd2d3f50de85a5596ed60f14ab212c8b1008e0130136af",
+    "gold_hash": "a29860df32e6a709af9e0711a559ab7c23f23ff4b32f1177f1aca0e1057c93ab"
+  },
+  "tatqa_000176": {
+    "query_hash": "6cfd5e0725bc1f67569597f86497f981283d21c4fe84a7bacdf1a6e37fd43713",
+    "gold_hash": "e73cda0bfe0620a952a07a66a3838979c19baa67393203b13c0b52292d7eaa9d"
+  },
+  "tatqa_000097": {
+    "query_hash": "a745b20337ad5d69b22ec865f73f89e3b33c11d67cfb58d5389324d1fe043c0a",
+    "gold_hash": "6e6b9a2c1ab47b7ea4dcb50a0bbc0bb7942762408ffcdf7c30b66689efc87c2a"
+  },
+  "tatqa_000505": {
+    "query_hash": "505d2c35ce934f8f71c423b4dcce9c5eaef476bbfa0a761987b650d557f7f2cc",
+    "gold_hash": "817d40aefa717104f06cf96f7b231fbc99e9ad9160fc2ffc67eec7f9d9753a8d"
+  },
+  "tatqa_000516": {
+    "query_hash": "e5cb0ab715ee0d4f8ef12a5236c243679d954631be36cde66f0fac58adad9ab8",
+    "gold_hash": "a0832a7a5757d0f85f9de3009095b770deef5031b22ebc668bee64e870ae43e6"
+  },
+  "tatqa_000232": {
+    "query_hash": "5f09ef32246e9366b5f4fd80596c58227b839ed85eeb5117cd3d3c54afa0a38c",
+    "gold_hash": "6ba3915c35e880a1d1d6d585062f4c63b2078ae23be5eaf587b48f02657ceff9"
+  },
+  "tatqa_000026": {
+    "query_hash": "6973a8a6bfcf7b9c1667cce7f1386fa8157ee76ee4274313210d2614aa1864bd",
+    "gold_hash": "f942899921fb6287abd04e37cc79485d9ffede6bcf8303875f400032e06e50e4"
+  },
+  "tatqa_000512": {
+    "query_hash": "ceec691583bd08e4110f0683893accdb7b94244e3daa66580ffeda4bd254ccea",
+    "gold_hash": "4f87b8dfded187305a7a6236aa7a2ac7373d08481d5ba0f20d736663a21563ac"
+  },
+  "tatqa_000530": {
+    "query_hash": "e40f5e27aac06842caac6d396902392ffe1f90014a0c403f0e3b9ac5167ecb44",
+    "gold_hash": "d8b681d7b3eb53087890dd604ad6ff3a71765152a002dbb9acdb741b702e7605"
+  },
+  "tatqa_000467": {
+    "query_hash": "1589bb799a0c94b6cd4347480d57f16ce5cfdbd07e0f3772d83b9ddece800ac9",
+    "gold_hash": "9e61d098be9e7c8601e1328e375f1e6b84c2f33bcd1f6f55141117279d61dc07"
+  },
+  "tatqa_000570": {
+    "query_hash": "d8dd7f82efddf1f0c118f108e400744947ac94410db77bae903362a724565378",
+    "gold_hash": "207bcd2d11b5c131efa195f7e2ed44f76b94cffd8c940b3e3a478fce50b89979"
+  },
+  "tatqa_000267": {
+    "query_hash": "079bb063656086d8ef898ee32feb27dfe348f30dd61cca15f93376c8751391c5",
+    "gold_hash": "5ded681662272a3c1a47928dd2b8bcccf9a2e590b680aa1d32ee2f4bd88a7cb6"
+  },
+  "tatqa_000529": {
+    "query_hash": "37cd588d4ddc59351f54d992c60fbbd3168936586c95567a72ab49b54068f41e",
+    "gold_hash": "bd19432c39d46f39be0049a6c6fc9b8152f2b17c674a13c933bbe5a916c9cccc"
+  },
+  "tatqa_000137": {
+    "query_hash": "02f32a47f3716ef8143423318703c6a50764bcf8a8b331bc18c776f50a26beb2",
+    "gold_hash": "5fa1ce93114c3411d88db94309dafbbf4335d28d8df7fa92235581525c92b8ca"
+  },
+  "tatqa_000540": {
+    "query_hash": "2d8de56e0f0712678a464680a8bd963deab41489e8f772ea7b8cae8165513b32",
+    "gold_hash": "f1472987f0ff5ed15dabb9e8e3a3643b0f2c25bb6c01f075e3d61e098e60cec0"
+  },
+  "tatqa_000167": {
+    "query_hash": "5c2702e9da929694d7fb8161b641472f9d1171308337143903790924159f1e4b",
+    "gold_hash": "9626702c440ce91a1b23d09590f371862c37af2ee4b35e18262e35f440d4fa45"
+  },
+  "tatqa_000511": {
+    "query_hash": "47ae36cf8f24254e97ad28590601f424f5545a79222088f1089a436773418079",
+    "gold_hash": "264690c2778e4192a8c85dbf7937ab203084ded6a2ce941b780790198abcc064"
+  },
+  "tatqa_000065": {
+    "query_hash": "c42740071f391c1c5cf2b834e9a164ba365459d60fa68e7504010caa68c8c8cc",
+    "gold_hash": "068ea21c7c65c8d55167fc9e94edf4b7decc772fc51f139bbdec21af797bf665"
+  },
+  "tatqa_000304": {
+    "query_hash": "58056551c4be9be4ed4bfc4a03f2fad97161da2b984e89be01c157c715a1aac7",
+    "gold_hash": "134b08ec9384fabbc69b7e607f3a720b63015fe0af956faae7e86d620d790fd2"
+  },
+  "tatqa_000365": {
+    "query_hash": "e737f3f7c2246c7b063fa8f3844947a31ae0d16f336c166c85f51f28908c3183",
+    "gold_hash": "5b4d09f35c4c2450e4e7c22aeeb91057f6ef67f60ab7fe6dd30d4867e85ae00a"
+  },
+  "tatqa_000236": {
+    "query_hash": "f74704aa52c6eab8542d8bb5572a6e789a24f431a64d12d1204a8b1ee8fea118",
+    "gold_hash": "cafbfe174f8cf4a37de01ac992179424c50d5c1658aa832f8277e6c70f3a430e"
+  },
+  "tatqa_000413": {
+    "query_hash": "d743b9b2dfd4d7875728c83bce2bcf153a03225551dc5a93736721ae2129f05e",
+    "gold_hash": "5ed7ba365789c6cc533934b665263283646608a6ada46f0e74c34901f38eb672"
+  },
+  "tatqa_000205": {
+    "query_hash": "22141029ac4d6f8ffd17ec6048b10f7f795158890e5ad43de74360fcc7ddba8c",
+    "gold_hash": "75ba6ae6a85ccb73187f759cb3950db140d13164b4a9eec1e9737fa3d4f62736"
+  }
+}
