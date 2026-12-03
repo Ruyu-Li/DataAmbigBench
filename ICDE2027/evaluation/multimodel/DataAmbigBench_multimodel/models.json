@@ -1,0 +1,80 @@
+[
+  {
+    "id": "gpt-4.1-mini",
+    "provider": "openai",
+    "key_env": "OPENAI_API_KEY",
+    "base_url": "https://api.openai.com/v1",
+    "enabled": true,
+    "temperature": 0
+  },
+  {
+    "id": "gpt-5-mini",
+    "provider": "openai",
+    "key_env": "OPENAI_API_KEY",
+    "base_url": "https://api.openai.com/v1",
+    "enabled": true,
+    "temperature": null,
+    "token_parameter": "max_completion_tokens",
+    "extra_payload": {
+      "reasoning_effort": "minimal"
+    }
+  },
+  {
+    "id": "gemini-3.1-flash-lite",
+    "provider": "gemini",
+    "key_env": "GEMINI_API_KEY",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "enabled": true,
+    "temperature": 0
+  },
+  {
+    "id": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "key_env": "GEMINI_API_KEY",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "enabled": true,
+    "temperature": 0
+  },
+  {
+    "id": "claude-haiku-4-5-20251001",
+    "provider": "anthropic",
+    "key_env": "ANTHROPIC_API_KEY",
+    "base_url": "https://api.anthropic.com/v1",
+    "enabled": true,
+    "temperature": 0
+  },
+  {
+    "id": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "key_env": "ANTHROPIC_API_KEY",
+    "base_url": "https://api.anthropic.com/v1",
+    "enabled": true,
+    "temperature": null
+  },
+  {
+    "id": "claude-sonnet-5",
+    "provider": "anthropic",
+    "key_env": "ANTHROPIC_API_KEY",
+    "base_url": "https://api.anthropic.com/v1",
+    "enabled": true,
+    "temperature": null
+  },
+  {
+    "id": "deepseek-v4-flash",
+    "provider": "deepseek",
+    "key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com",
+    "enabled": true,
+    "temperature": 0,
+    "base_env": "DEEPSEEK_BASE_URL",
+    "allow_unlisted": true,
+    "datasets": [
+      "nyc311"
+    ],
+    "extra_payload": {
+      "thinking": {
+        "type": "disabled"
+      }
+    }
+  }
+]
